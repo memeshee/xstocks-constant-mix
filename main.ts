@@ -17,7 +17,7 @@ const TARGET_BPS = 2500n;
 /** Rebalance when a position drifts more than 0.10% of equity from its target. */
 const DRIFT_BPS = 10n;
 /** Check the weights every 15 bars; a bar of drift is noise, a quarter hour is a drift. */
-const CHECK_EVERY = 5;
+const CHECK_EVERY = 1;
 const MAX_SLIPPAGE_BPS = 500;
 
 /** Buys chosen on the previous batch, sent once the trims' proceeds are in cash. */
